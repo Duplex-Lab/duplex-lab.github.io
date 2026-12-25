@@ -1,0 +1,70 @@
+{
+  "brand": {
+    "name": "Duplex Lab",
+    "tagline": "Minimalist tooling for Minecraft Bedrock."
+  },
+  "links": {
+    "discord": "https://discord.gg/t7YAJVBDQb",
+    "githubOrg": "https://github.com/duplex-lab"
+  },
+  "repos": {
+    "proxy": "duplex-lab/proxy",
+    "client": "duplex-lab/client",
+    "api": "duplex-lab/api"
+  },
+  "products": {
+    "proxy": "coming_soon",
+    "client": "live",
+    "api": "live"
+  },
+  "apiDocs": {
+    "markdownFilename": "DOCUMENTATION.md",
+    "fallbackBranch": "main"
+  },
+  "pricing": {
+    "proxy": {
+      "enabled": false,
+      "kicker": "Proxy Access",
+      "title": "Standalone & free to run.",
+      "subtitle": "Configure or hide this entire section anytime in data.json.",
+      "plans": [
+        {
+          "name": "Community",
+          "price": "$0",
+          "period": "forever",
+          "subtitle": "Core standalone proxy & built-in utility mods.",
+          "features": [
+            "Standalone Bedrock proxy",
+            "Fullbright & utility modules",
+            "GitHub Release updates"
+          ],
+          "recommended": true,
+          "ctaText": "Download Proxy",
+          "ctaAction": "download-proxy"
+        }
+      ]
+    },
+    "client": {
+      "enabled": false,
+      "kicker": "Client Access",
+      "title": "Choose your access.",
+      "subtitle": "Set pricing.client.enabled to false in data.json to hide this section.",
+      "plans": [
+        {
+          "name": "Trial",
+          "price": "$0",
+          "period": "limited",
+          "subtitle": "Test the local HTTP API and module workflow.",
+          "features": [
+            "Local HTTP API access",
+            "Core module toggles",
+            "Community Discord support"
+          ],
+          "recommended": false,
+          "ctaText": "Download Client",
+          "ctaAction": "download-client"
+        }
+      ]
+    }
+  }
+}

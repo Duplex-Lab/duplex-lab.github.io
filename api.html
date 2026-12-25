@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Duplex API — a lightweight local HTTP API for controlling Duplex Client modules and building your own interface.">
+  <title>Duplex API — Duplex Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css">
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="api-landing-view">
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+          <span class="brand-name">Duplex API</span>
+          <span class="brand-by">by Duplex Lab</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="desktop-nav">
+          <a href="index.html">Home</a>
+          <a href="proxy.html">Proxy</a>
+          <a href="client.html">Client</a>
+          <a class="active" href="api.html">API</a>
+          <a data-discord href="#">Discord</a>
+          <a class="nav-cta" data-download-open="api" href="#download-modal">Download</a>
+        </div>
+        <div class="mobile-nav" id="mobile-nav" hidden>
+          <a href="index.html">Home</a>
+          <a href="proxy.html">Proxy</a>
+          <a href="client.html">Client</a>
+          <a href="api.html">API</a>
+          <a data-discord href="#">Discord</a>
+          <a data-download-open="api" href="#download-modal">Download</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-compact section container reveal">
+        <div class="eyebrow">Minecraft Bedrock <span>•</span> Duplex HTTP API</div>
+        <h1>Build your own<br><em>experience.</em></h1>
+        <p class="hero-copy">Duplex API exposes the client's modules over a lightweight local HTTP server, so you can build custom interfaces, scripts, and tools instead of being locked into a predefined UI.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" data-download-open="api" href="#download-modal">Download</a>
+          <a class="button button-ghost" data-open-docs href="#docs">View Documentation <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span>Your UI. Your scripts. Localhost HTTP.</div>
+      </section>
+
+      <section class="principle section container reveal" id="idea">
+        <div class="section-kicker">The idea</div>
+        <div class="principle-grid">
+          <div>
+            <h2>Duplex provides the modules.<br><span>You build the interface.</span></h2>
+          </div>
+          <div class="principle-copy">
+            <p>The API is intentionally lightweight. It exposes simple JSON endpoints on <code>http://127.0.0.1:65534</code> for injecting, toggling modules, and updating values.</p>
+            <p>That leaves the experience to you. Build a custom overlay, a web dashboard, a script, or an automation workflow around the modules Duplex exposes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="surface-band section" id="api-preview">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <div class="section-kicker">Capabilities</div>
+              <h2>The API gives you<br>the building blocks.</h2>
+            </div>
+            <p>Duplex ships the backend. The HTTP API gives you full control over modules, variables, and lifecycle.</p>
+          </div>
+
+          <div class="api-layout reveal">
+            <div class="api-capabilities">
+              <div class="capability"><span>01</span><div><h3>Inject &amp; Control</h3><p>Manage backend injection state and lifecycle over HTTP.</p></div></div>
+              <div class="capability"><span>02</span><div><h3>Toggle Modules</h3><p>Enable or disable exposed modules via <code>/toggle</code>.</p></div></div>
+              <div class="capability"><span>03</span><div><h3>Set Values</h3><p>Adjust module variables in real time with <code>/set</code>.</p></div></div>
+              <div class="capability"><span>04</span><div><h3>Sync Config</h3><p>Read full module state anytime via <code>/get_config</code>.</p></div></div>
+            </div>
+
+            <div class="code-card">
+              <div class="code-toolbar">
+                <span class="traffic"><i></i><i></i><i></i></span>
+                <span class="code-file">example.py</span>
+                <button class="copy-button" type="button" data-copy="api-code">Copy</button>
+              </div>
+              <div class="code-wrap">
+                <ol class="line-numbers"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li><li>11</li><li>12</li></ol>
+                <pre><code id="api-code" class="language-python">import json
+import urllib.request
+
+BASE = "http://127.0.0.1:65534"
+
+req = urllib.request.Request(
+    f"{BASE}/toggle",
+    data=json.dumps({"module_id": "reach", "toggle": True}).encode(),
+    headers={"Content-Type": "application/json"},
+    method="POST",
+)
+print(urllib.request.urlopen(req).read().decode())</code></pre>
+              </div>
+              <div class="code-caption">Local HTTP API on <code>http://127.0.0.1:65534</code> — view the full reference in the documentation.</div>
+            </div>
+          </div>
+
+          <div class="hero-actions" style="margin-top:36px;">
+            <a class="button button-primary" data-open-docs href="#docs">View Documentation <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" data-download-open="api" href="#download-modal">Download Latest Release</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section container reveal">
+        <div class="section-kicker">Workflow</div>
+        <div class="process-grid">
+          <article><span>01</span><h3>Download</h3><p>Grab the latest Duplex API release from GitHub.</p></article>
+          <article><span>02</span><h3>Inject</h3><p>Call <code>/inject</code> or check status on <code>/</code>.</p></article>
+          <article><span>03</span><h3>Connect</h3><p>Send HTTP requests to <code>127.0.0.1:65534</code> from any language.</p></article>
+          <article><span>04</span><h3>Customize</h3><p>Build your own overlay, web UI, or hotkey script.</p></article>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="download-box">
+          <div>
+            <div class="section-kicker">Release</div>
+            <h2>Get Duplex API.</h2>
+            <p>Download the latest standalone release directly from GitHub Releases.</p>
+          </div>
+          <div class="download-actions">
+            <a class="button button-primary" data-download-open="api" href="#download-modal">Download Latest</a>
+            <a class="button button-ghost" data-open-docs href="#docs">View Documentation ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="brand">
+            <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+            <span class="brand-name">Duplex Lab</span>
+            <span class="brand-by">Duplex API</span>
+          </div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="proxy.html">Proxy</a>
+            <a href="client.html">Client</a>
+            <a data-discord href="#">Discord</a>
+          </div>
+          <div class="copyright">© Duplex Lab</div>
+        </div>
+        <div class="disclaimer">Duplex Lab is not affiliated with, endorsed by, or associated with Mojang, Minecraft, or Microsoft in any way. Documentation and downloads are served from official GitHub Releases.</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Dedicated Documentation View (hidden from normal scroll flow until opened) -->
+  <div class="docs-page" id="docs-view" hidden>
+    <header class="docs-top">
+      <div class="container">
+        <a class="brand" href="#top" id="docs-back-btn">
+          <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+          <span class="brand-name">Duplex API</span>
+          <span class="brand-by">Docs</span>
+        </a>
+        <button class="docs-back" id="docs-close-btn" type="button">← Back to API</button>
+      </div>
+    </header>
+
+    <div class="container docs-layout">
+      <aside class="docs-sidebar" aria-label="API Navigation">
+        <button class="button button-ghost docs-mobile-menu" id="docs-mobile-menu" type="button" aria-expanded="false" aria-controls="docs-nav">
+          Endpoints Menu
+        </button>
+        <input class="docs-search" id="docs-search" type="search" placeholder="Filter endpoints..." aria-label="Filter API endpoints">
+        <nav class="docs-nav" id="docs-nav"></nav>
+      </aside>
+
+      <article class="docs-content" id="docs-dynamic-root">
+        <div class="docs-status-box">
+          Loading latest <code>DOCUMENTATION.md</code> from GitHub Releases...
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <div class="download-modal" id="download-modal" hidden role="dialog" aria-modal="true" aria-labelledby="download-title">
+    <div class="download-modal-backdrop" data-download-close></div>
+    <div class="download-dialog" tabindex="-1">
+      <div class="download-dialog-header">
+        <div>
+          <div class="section-kicker">GitHub Releases</div>
+          <h2 id="download-title">Download Duplex API</h2>
+        </div>
+        <button class="download-dialog-close" type="button" data-download-close aria-label="Close download modal">×</button>
+      </div>
+      <p class="download-release-meta" id="download-release-meta">Loading latest release...</p>
+      <div class="download-role-grid" id="download-product-picker" hidden></div>
+      <div class="download-options" id="download-options">
+        <div class="download-asset-list" id="download-asset-list"></div>
+      </div>
+      <p class="download-status" id="download-status"></p>
+      <div class="download-dialog-footer">
+        <button class="download-back" id="download-back" type="button" hidden>← Back</button>
+        <a class="download-view-release" id="download-view-release" href="#" target="_blank" rel="noopener noreferrer">View Release on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-json.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>

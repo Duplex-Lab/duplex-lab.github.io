@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Duplex Proxy — a standalone Minecraft Bedrock proxy with built-in utility mods such as Fullbright.">
+  <title>Duplex Proxy — Duplex Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+        <span class="brand-name">Duplex Proxy</span>
+        <span class="brand-by">by Duplex Lab</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a class="active" href="proxy.html">Proxy</a>
+        <a href="client.html">Client</a>
+        <a href="api.html">API</a>
+        <a data-discord href="#">Discord</a>
+        <a class="nav-cta" data-download-open="proxy" href="#download-modal">Download</a>
+      </div>
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <a href="index.html">Home</a>
+        <a href="proxy.html">Proxy</a>
+        <a href="client.html">Client</a>
+        <a href="api.html">API</a>
+        <a data-discord href="#">Discord</a>
+        <a data-download-open="proxy" href="#download-modal">Download</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-compact section container reveal">
+      <div class="eyebrow">Minecraft Bedrock <span>•</span> Standalone Proxy</div>
+      <h1>Lightweight proxy.<br><em>Built-in utilities.</em></h1>
+      <p class="hero-copy">Duplex Proxy runs as a standalone Bedrock proxy with built-in utility modules like Fullbright—no client injection required.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" data-download-open="proxy" href="#download-modal">Download Proxy</a>
+        <a class="button button-ghost" href="#features">View Features</a>
+      </div>
+      <div class="hero-note"><span class="note-dot"></span>Standalone execution. Clean packet handling.</div>
+    </section>
+
+    <section class="section container reveal" id="features">
+      <div class="section-kicker">Features</div>
+      <div class="developer-heading">
+        <h2>Everything you need.<br>Nothing in the way.</h2>
+        <p>Designed to sit cleanly between your Bedrock client and target server with practical utility mods ready out of the box.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article>
+          <span>01</span>
+          <h3>Standalone Architecture</h3>
+          <p>Runs independently without modifying or injecting into the Minecraft Bedrock binary.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Utility Mods Included</h3>
+          <p>Built-in quality-of-life modules including Fullbright and lightweight packet utilities.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Minimal Overhead</h3>
+          <p>Low-latency forwarding built for stability across Bedrock versions and server setups.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="technical section reveal">
+      <div class="container technical-grid">
+        <div>
+          <div class="section-kicker">Overview</div>
+          <h2>Simple to launch.</h2>
+          <p>Point your Bedrock client to the local proxy address, toggle the utility modules you want, and connect as normal. Updates are published directly to GitHub Releases.</p>
+        </div>
+        <div class="spec-panel">
+          <div><span>Mode</span><strong>Standalone Proxy</strong></div>
+          <div><span>Injection</span><strong>Not Required</strong></div>
+          <div><span>Included Mods</span><strong>Fullbright & Utilities</strong></div>
+          <div><span>Distribution</span><strong>GitHub Releases</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing section container reveal" id="pricing" data-pricing-target="proxy">
+      <div class="section-kicker" data-pricing-kicker>Access</div>
+      <div class="pricing-heading">
+        <h2 data-pricing-title>Simple access.</h2>
+        <p data-pricing-subtitle></p>
+      </div>
+      <div class="pricing-grid" data-pricing-grid></div>
+    </section>
+
+    <section class="section container reveal">
+      <div class="download-box">
+        <div>
+          <div class="section-kicker">Release</div>
+          <h2>Get Duplex Proxy.</h2>
+          <p>Fetch the latest build directly from GitHub Releases.</p>
+        </div>
+        <div class="download-actions">
+          <a class="button button-primary" data-download-open="proxy" href="#download-modal">Download Latest</a>
+          <a class="button button-ghost" data-discord href="#">Discord ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="brand">
+          <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+          <span class="brand-name">Duplex Lab</span>
+          <span class="brand-by">Duplex Proxy</span>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="client.html">Client</a>
+          <a href="api.html">API</a>
+          <a data-discord href="#">Discord</a>
+        </div>
+        <div class="copyright">© Duplex Lab</div>
+      </div>
+      <div class="disclaimer">Duplex Lab is not affiliated with, endorsed by, or associated with Mojang, Minecraft, or Microsoft in any way. Downloads are served from official GitHub Releases.</div>
+    </div>
+  </footer>
+
+  <div class="download-modal" id="download-modal" hidden role="dialog" aria-modal="true" aria-labelledby="download-title">
+    <div class="download-modal-backdrop" data-download-close></div>
+    <div class="download-dialog" tabindex="-1">
+      <div class="download-dialog-header">
+        <div>
+          <div class="section-kicker">GitHub Releases</div>
+          <h2 id="download-title">Download Duplex Proxy</h2>
+        </div>
+        <button class="download-dialog-close" type="button" data-download-close aria-label="Close download modal">×</button>
+      </div>
+      <p class="download-release-meta" id="download-release-meta">Loading latest release...</p>
+      <div class="download-role-grid" id="download-product-picker" hidden></div>
+      <div class="download-options" id="download-options">
+        <div class="download-asset-list" id="download-asset-list"></div>
+      </div>
+      <p class="download-status" id="download-status"></p>
+      <div class="download-dialog-footer">
+        <button class="download-back" id="download-back" type="button" hidden>← Back</button>
+        <a class="download-view-release" id="download-view-release" href="#" target="_blank" rel="noopener noreferrer">View Release on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

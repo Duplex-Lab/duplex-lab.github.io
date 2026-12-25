@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Duplex Client — a fast, lightweight, and modular Minecraft Bedrock client.">
+  <title>Duplex Client — Duplex Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+        <span class="brand-name">Duplex Client</span>
+        <span class="brand-by">by Duplex Lab</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a href="proxy.html">Proxy</a>
+        <a class="active" href="client.html">Client</a>
+        <a href="api.html">API</a>
+        <a data-discord href="#">Discord</a>
+        <a class="nav-cta" data-download-open="client" href="#download-modal">Download</a>
+      </div>
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <a href="index.html">Home</a>
+        <a href="proxy.html">Proxy</a>
+        <a href="client.html">Client</a>
+        <a href="api.html">API</a>
+        <a data-discord href="#">Discord</a>
+        <a data-download-open="client" href="#download-modal">Download</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-compact section container reveal">
+      <div class="eyebrow">Minecraft Bedrock <span>•</span> Duplex Client</div>
+      <h1>Fast, modular,<br><em>built to play.</em></h1>
+      <p class="hero-copy">Duplex Client brings essential combat, movement, and utility modules to Minecraft Bedrock with a clean, lightweight footprint and smart version support.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" data-download-open="client" href="#download-modal">Download Client</a>
+        <a class="button button-ghost" href="#features">Explore Features</a>
+      </div>
+      <div class="hero-note"><span class="note-dot"></span>Instant injection. Zero clutter.</div>
+    </section>
+
+    <section class="section container reveal" id="features">
+      <div class="section-kicker">Features</div>
+      <div class="developer-heading">
+        <h2>Focused modules.<br>Smooth gameplay.</h2>
+        <p>Every module is tuned for responsiveness and minimal FPS impact, with sliders and toggles that stay out of your way.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article>
+          <span>01</span>
+          <h3>Combat &amp; Reach</h3>
+          <p>Fine-tune Reach and Hitbox values with smooth, responsive controls tailored to your playstyle.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Movement Modules</h3>
+          <p>Includes Speed, Phasefly, and movement tweaks designed for consistent handling in-game.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>World &amp; Utility</h3>
+          <p>Force coordinates on or off and toggle quality-of-life utilities on the fly without restarting.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Smart Version Support</h3>
+          <p>Automatic version detection with intelligent fallback across Bedrock updates so you spend less time waiting.</p>
+        </article>
+        <article>
+          <span>05</span>
+          <h3>Swappable Interfaces</h3>
+          <p>Use your preferred launcher or community UI—modules stay synced cleanly across sessions.</p>
+        </article>
+        <article>
+          <span>06</span>
+          <h3>Lightweight Footprint</h3>
+          <p>Fast injection in fractions of a second with minimal memory and CPU overhead while playing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="process section container reveal">
+      <div class="section-kicker">Getting Started</div>
+      <div class="process-grid">
+        <article><span>01</span><h3>Download</h3><p>Grab the latest Duplex Client release directly from GitHub.</p></article>
+        <article><span>02</span><h3>Launch Bedrock</h3><p>Open Minecraft Bedrock as you normally would.</p></article>
+        <article><span>03</span><h3>Inject</h3><p>Start Duplex Client to attach cleanly in under a second.</p></article>
+        <article><span>04</span><h3>Play</h3><p>Toggle modules, adjust sliders, and jump right into your world.</p></article>
+      </div>
+    </section>
+
+    <section class="technical section reveal">
+      <div class="container technical-grid">
+        <div>
+          <div class="section-kicker">Compatibility</div>
+          <h2>Built to keep up with Bedrock.</h2>
+          <p>Duplex Client automatically detects your installed Minecraft Bedrock version and applies exact or closest-family compatibility so minor game patches don't immediately break your setup.</p>
+        </div>
+        <div class="spec-panel">
+          <div><span>Platform</span><strong>Minecraft Bedrock (Windows)</strong></div>
+          <div><span>Injection</span><strong>Sub-second Startup</strong></div>
+          <div><span>Version Handling</span><strong>Exact &amp; Family Fallback</strong></div>
+          <div><span>Updates</span><strong>GitHub Releases</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing section container reveal" id="pricing" data-pricing-target="client">
+      <div class="section-kicker" data-pricing-kicker>Access</div>
+      <div class="pricing-heading">
+        <h2 data-pricing-title>Choose your access.</h2>
+        <p data-pricing-subtitle></p>
+      </div>
+      <div class="pricing-grid" data-pricing-grid></div>
+    </section>
+
+    <section class="faq section container reveal">
+      <div class="section-kicker">FAQ</div>
+      <div class="faq-list">
+        <details>
+          <summary>How do I install and run Duplex Client?<span>+</span></summary>
+          <p>Download the latest release using the Download button above, launch Minecraft Bedrock, and run Duplex Client. No complex setup required.</p>
+        </details>
+        <details>
+          <summary>What happens when Minecraft Bedrock updates?<span>+</span></summary>
+          <p>Duplex Client includes automatic version-family fallback so it can often keep working on minor patches, and full updates are published to GitHub Releases.</p>
+        </details>
+        <details>
+          <summary>Where do downloads come from?<span>+</span></summary>
+          <p>All client builds are fetched directly from official Duplex Lab GitHub Releases.</p>
+        </details>
+        <details>
+          <summary>Can developers build custom UIs for it?<span>+</span></summary>
+          <p>Yes—if you're a developer looking to build your own interface or tool, check out the <a href="api.html" style="text-decoration:underline;color:#ddd;">API documentation</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section container reveal">
+      <div class="download-box">
+        <div>
+          <div class="section-kicker">Release</div>
+          <h2>Get Duplex Client.</h2>
+          <p>Download the latest build directly from GitHub Releases.</p>
+        </div>
+        <div class="download-actions">
+          <a class="button button-primary" data-download-open="client" href="#download-modal">Download Latest</a>
+          <a class="button button-ghost" data-discord href="#">Discord ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="brand">
+          <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+          <span class="brand-name">Duplex Lab</span>
+          <span class="brand-by">Duplex Client</span>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="proxy.html">Proxy</a>
+          <a href="api.html">API</a>
+          <a data-discord href="#">Discord</a>
+        </div>
+        <div class="copyright">© Duplex Lab</div>
+      </div>
+      <div class="disclaimer">Duplex Lab is not affiliated with, endorsed by, or associated with Mojang, Minecraft, or Microsoft in any way. Downloads are served from official GitHub Releases.</div>
+    </div>
+  </footer>
+
+  <div class="download-modal" id="download-modal" hidden role="dialog" aria-modal="true" aria-labelledby="download-title">
+    <div class="download-modal-backdrop" data-download-close></div>
+    <div class="download-dialog" tabindex="-1">
+      <div class="download-dialog-header">
+        <div>
+          <div class="section-kicker">GitHub Releases</div>
+          <h2 id="download-title">Download Duplex Client</h2>
+        </div>
+        <button class="download-dialog-close" type="button" data-download-close aria-label="Close download modal">×</button>
+      </div>
+      <p class="download-release-meta" id="download-release-meta">Loading latest release...</p>
+      <div class="download-role-grid" id="download-product-picker" hidden></div>
+      <div class="download-options" id="download-options">
+        <div class="download-asset-list" id="download-asset-list"></div>
+      </div>
+      <p class="download-status" id="download-status"></p>
+      <div class="download-dialog-footer">
+        <button class="download-back" id="download-back" type="button" hidden>← Back</button>
+        <a class="download-view-release" id="download-view-release" href="#" target="_blank" rel="noopener noreferrer">View Release on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Duplex Lab — minimalist Minecraft Bedrock tooling: Duplex Proxy, Duplex Client, and the Duplex HTTP API.">
+  <title>Duplex Lab — Modular Bedrock Tooling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+        <span class="brand-name">Duplex Lab</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="desktop-nav">
+        <a class="active" href="index.html">Home</a>
+        <a href="proxy.html">Proxy</a>
+        <a href="client.html">Client</a>
+        <a href="api.html">API</a>
+        <a data-discord href="#">Discord</a>
+        <a class="nav-cta" data-download-open="choose" href="#download-modal">Download</a>
+      </div>
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <a href="index.html">Home</a>
+        <a href="proxy.html">Proxy</a>
+        <a href="client.html">Client</a>
+        <a href="api.html">API</a>
+        <a data-discord href="#">Discord</a>
+        <a data-download-open="choose" href="#download-modal">Download</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container reveal">
+      <div class="eyebrow">Minecraft Bedrock <span>•</span> Duplex Lab</div>
+      <h1>Minimalist tools.<br><em>Built for control.</em></h1>
+      <p class="hero-copy">Duplex Lab builds focused software for Minecraft Bedrock — a standalone utility proxy and a modular client powered by a local HTTP API.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" data-download-open="choose" href="#download-modal">Download Latest</a>
+        <a class="button button-ghost" href="api.html">Read API Docs <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-note"><span class="note-dot"></span>Direct GitHub Releases. Zero bloat.</div>
+    </section>
+
+    <section class="surface-band section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">Ecosystem</div>
+            <h2>Two products.<br>One lab.</h2>
+          </div>
+          <p>Choose the standalone proxy for lightweight utility mods, or the client to build your own interface around exposed modules.</p>
+        </div>
+
+        <div class="product-grid reveal">
+          <a class="product-card" href="proxy.html">
+            <div>
+              <span class="product-tag">01 • Standalone</span>
+              <h3>Duplex Proxy</h3>
+              <p>A standalone Bedrock proxy with built-in utility modules like Fullbright, clean routing, and zero injection overhead.</p>
+            </div>
+            <div class="product-card-footer">
+              <span>Explore Proxy</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="product-card" href="client.html">
+            <div>
+              <span class="product-tag">02 • Modular</span>
+              <h3>Duplex Client</h3>
+              <p>Exposes client modules over a local HTTP API so you can build custom UIs, scripts, and automation workflows.</p>
+            </div>
+            <div class="product-card-footer">
+              <span>Explore Client</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a class="product-card" href="api.html">
+            <div>
+              <span class="product-tag">03 • Reference</span>
+              <h3>Duplex API</h3>
+              <p>Live endpoint documentation generated directly from the latest GitHub release markdown specification.</p>
+            </div>
+            <div class="product-card-footer">
+              <span>Open Docs</span>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="principle section container reveal">
+      <div class="section-kicker">Philosophy</div>
+      <div class="principle-grid">
+        <div>
+          <h2>Less interface.<br><span>More capability.</span></h2>
+        </div>
+        <div class="principle-copy">
+          <p>Everything at Duplex Lab is distributed directly through GitHub Releases, keeping updates transparent, verifiable, and fast to fetch.</p>
+          <p>Whether you want a standalone proxy with essential utility mods or an HTTP-controllable client backend, you stay in control of your setup.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section container reveal">
+      <div class="final-line"></div>
+      <div class="section-kicker">Community & Releases</div>
+      <h2>Start with<br><em>Duplex Lab.</em></h2>
+      <p>Join the Discord for updates, support, and community builds.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" data-download-open="choose" href="#download-modal">Download</a>
+        <a class="button button-ghost" data-discord href="#">Join Discord <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="brand">
+          <img class="brand-logo" src="assets/images/logo.svg" alt="Duplex Lab logo">
+          <span class="brand-name">Duplex Lab</span>
+        </div>
+        <div class="footer-links">
+          <a href="proxy.html">Proxy</a>
+          <a href="client.html">Client</a>
+          <a href="api.html">API</a>
+          <a data-discord href="#">Discord</a>
+        </div>
+        <div class="copyright">© Duplex Lab</div>
+      </div>
+      <div class="disclaimer">Duplex Lab is not affiliated with, endorsed by, or associated with Mojang, Minecraft, or Microsoft in any way. Downloads are served from official GitHub Releases.</div>
+    </div>
+  </footer>
+
+  <div class="download-modal" id="download-modal" hidden role="dialog" aria-modal="true" aria-labelledby="download-title">
+    <div class="download-modal-backdrop" data-download-close></div>
+    <div class="download-dialog" tabindex="-1">
+      <div class="download-dialog-header">
+        <div>
+          <div class="section-kicker">GitHub Releases</div>
+          <h2 id="download-title">Download Duplex</h2>
+        </div>
+        <button class="download-dialog-close" type="button" data-download-close aria-label="Close download modal">×</button>
+      </div>
+      <p class="download-release-meta" id="download-release-meta">Select a product to fetch its latest GitHub Release.</p>
+
+      <div class="download-role-grid" id="download-product-picker">
+        <button class="download-role" type="button" data-download-product="proxy">
+          <strong>Duplex Proxy</strong>
+          <span>Standalone Bedrock proxy with built-in utility mods.</span>
+        </button>
+        <button class="download-role" type="button" data-download-product="client">
+          <strong>Duplex Client</strong>
+          <span>Modular client controlled via the local HTTP API.</span>
+        </button>
+      </div>
+
+      <div class="download-options" id="download-options" hidden>
+        <div class="download-asset-list" id="download-asset-list"></div>
+      </div>
+
+      <p class="download-status" id="download-status"></p>
+
+      <div class="download-dialog-footer">
+        <button class="download-back" id="download-back" type="button" hidden>← Choose another product</button>
+        <a class="download-view-release" id="download-view-release" href="#" target="_blank" rel="noopener noreferrer">View Release on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
