@@ -396,6 +396,28 @@
         });
       });
     }
+
+    nav.addEventListener("click", event => {
+      const link = event.target.closest("a[data-target-id]");
+      if (!link) return;
+
+      event.preventDefault();
+      const targetId = link.dataset.targetId;
+      const target = document.getElementById(targetId);
+
+      nav.querySelectorAll("a").forEach(a => a.classList.remove("active"));
+      link.classList.add("active");
+
+      if (mobileMenuBtn && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      }
+
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        history.replaceState(null, "", `#docs/${encodeURIComponent(targetId)}`);
+      }
+    });
   }
 
   async function fetchMarkdownFromLatestRelease(config) {
@@ -458,12 +480,15 @@
 
     let loaded = false;
 
+    function isDocsHash(hash) {
+      return hash === "#docs" || hash.startsWith("#docs/");
+    }
+
     function showDocs(pushHistory = false) {
       landingView.hidden = true;
       docsView.hidden = false;
-      window.scrollTo({ top: 0, behavior: "auto" });
 
-      if (pushHistory && window.location.hash !== "#docs") {
+      if (pushHistory && !isDocsHash(window.location.hash)) {
         history.pushState(null, "", "#docs");
       }
 
@@ -471,6 +496,17 @@
         loaded = true;
         onFirstOpen();
       }
+
+      if (window.location.hash.startsWith("#docs/")) {
+        const targetId = decodeURIComponent(window.location.hash.slice("#docs/".length));
+        const target = document.getElementById(targetId);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+      }
+
+      window.scrollTo({ top: 0, behavior: "auto" });
     }
 
     function showLanding(pushHistory = false) {
@@ -478,7 +514,7 @@
       landingView.hidden = false;
       window.scrollTo({ top: 0, behavior: "auto" });
 
-      if (pushHistory && window.location.hash === "#docs") {
+      if (pushHistory && isDocsHash(window.location.hash)) {
         history.pushState(null, "", window.location.pathname);
       }
     }
@@ -499,7 +535,7 @@
     });
 
     function syncFromHash() {
-      if (window.location.hash === "#docs") {
+      if (isDocsHash(window.location.hash)) {
         showDocs(false);
       } else {
         showLanding(false);
@@ -509,7 +545,7 @@
     window.addEventListener("popstate", syncFromHash);
     window.addEventListener("hashchange", syncFromHash);
 
-    if (window.location.hash === "#docs") {
+    if (isDocsHash(window.location.hash)) {
       showDocs(false);
     }
 
